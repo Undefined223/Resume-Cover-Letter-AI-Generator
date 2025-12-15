@@ -1,0 +1,34 @@
+{
+    "title": "Créez votre CV avec l'IA",
+    "hero": {
+        "heading_1": "Construisez Votre Avenir.",
+        "heading_2": "Instantanément",
+        "subtitle": "CV et Lettres de Motivation Générés par IA Qui Vous Feront Embaucher",
+        "cta_resume": "Générer un CV Maintenant",
+        "cta_cover_letter": "Créer une Lettre de Motivation"
+    },
+    "features": {
+        "feature_1": {
+            "title": "Contenu Piloté par l'IA",
+            "description": "Des algorithmes intelligents suggèrent des réalisations percutantes et spécifiques à votre secteur."
+        },
+        "feature_2": {
+            "title": "Modèles Personnalisables",
+            "description": "Choisissez parmi une galerie de mises en page professionnelles et compatibles avec les ATS."
+        },
+        "feature_3": {
+            "title": "Téléchargements Instantanés",
+            "description": "Exportez vos documents en PDF, DOCX ou format texte en quelques secondes."
+        }
+    },
+    "header": {
+        "brand": "JOBIFY",
+        "tagline": "Votre Prochain Pas de Carrière Commence Ici"
+    },
+    "footer": {
+        "about": "À Propos",
+        "pricing": "Tarification",
+        "faq": "FAQ",
+        "contact": "Contact"
+    }
+}

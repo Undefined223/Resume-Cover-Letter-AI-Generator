@@ -1,0 +1,34 @@
+{
+    "title": "Build your resume with AI",
+    "hero": {
+        "heading_1": "Craft Your Future.",
+        "heading_2": "Instantly",
+        "subtitle": "AI-Powered Resumes & Cover Letters That Get You Hired",
+        "cta_resume": "Generate Resume Now",
+        "cta_cover_letter": "Create Cover Letter"
+    },
+    "features": {
+        "feature_1": {
+            "title": "AI-Driven Content",
+            "description": "Intelligent algorithms suggest impactful, industry-specific achievements."
+        },
+        "feature_2": {
+            "title": "Customizable Templates",
+            "description": "Choose from a gallery of professionally designed, ATS-friendly layouts."
+        },
+        "feature_3": {
+            "title": "Instant Downloads",
+            "description": "Export your documents in PDF, DOCX, or text format in seconds."
+        }
+    },
+    "header": {
+        "brand": "JOBIFY",
+        "tagline": "Your Next Career Move Starts Here"
+    },
+    "footer": {
+        "about": "About Us",
+        "pricing": "Pricing",
+        "faq": "FAQ",
+        "contact": "Contact"
+    }
+}
